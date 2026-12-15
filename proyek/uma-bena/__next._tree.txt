@@ -1,6 +1,6 @@
-:HL["/casayharmony/_next/static/chunks/31z5_6p_-r-tb.css","style"]
+:HL["/casayharmony/_next/static/chunks/0j-cal902nce3.css","style"]
 :HL["/casayharmony/_next/static/media/b67966e0b83b2cd0-s.p.12300bye02fof.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/casayharmony/_next/static/media/c47649aa31f9e140-s.p.3lxpqujs87tck.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/casayharmony/foto/rumahkayu.jpg","image",{"imageSrcSet":"/casayharmony/foto/rumahkayu-800.jpg 800w, /casayharmony/foto/rumahkayu.jpg 1600w","imageSizes":"(min-width: 768px) 50vw, 100vw","fetchPriority":"high"}]
 :HL["/casayharmony/logogram-casay.svg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"proyek","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"uma-bena","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"dwzI2X9QznIeqqRphO97B"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"proyek","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"uma-bena","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"xxUy9omfbqw8iSXhG32bD"}
