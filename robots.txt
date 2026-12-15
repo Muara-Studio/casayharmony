@@ -1,2 +1,4 @@
 User-agent: *
 Disallow: /
+
+Sitemap: https://muara-studio.github.io/casayharmony/sitemap.xml
