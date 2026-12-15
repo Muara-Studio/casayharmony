@@ -3,4 +3,4 @@
 :HL["/casayharmony/_next/static/media/c47649aa31f9e140-s.p.3lxpqujs87tck.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/casayharmony/foto/kamar.jpg","image",{"imageSrcSet":"/casayharmony/foto/kamar-800.jpg 800w, /casayharmony/foto/kamar.jpg 1600w","imageSizes":"(min-width: 768px) 50vw, 100vw","fetchPriority":"high"}]
 :HL["/casayharmony/logogram-casay.svg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"proyek","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"enyphen-house","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"fNZwPF9nCnOX3CokFH6g5"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"proyek","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"enyphen-house","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"P09IIhRzES_iBgTJiqgJp"}
